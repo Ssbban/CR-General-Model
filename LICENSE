@@ -1,11 +1,21 @@
 Ss-babaaini
 Copyright (c) 2026 Ss-babaaini
 
-The text of this repository is licensed under the Creative Commons
+The Ss-babaaini model (the fine-tuned weights in Ss-babaaini.onnx) and its
+documentation are licensed under the Creative Commons
 Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
 
     Summary:     https://creativecommons.org/licenses/by-nc/4.0/
     Legal text:  https://creativecommons.org/licenses/by-nc/4.0/legalcode
 
-The Ss-babaaini model is not part of this repository, and no license to it is
-granted here. Commercial use of the model is not permitted.
+COMMERCIAL USE IS NOT PERMITTED. You may use, share and adapt the model for
+non-commercial purposes if you give credit to Ss-babaaini, link to the license
+and state your changes.
+
+The model is provided as is, without warranty of any kind. The legal text above
+governs; this page is only a notice of it.
+
+The model is a fine-tuned derivative of GolemSmash v2, which its author released
+under the MIT License. That notice is kept in THIRD_PARTY_NOTICES.txt. The MIT
+License continues to apply to the original GolemSmash v2; it does not grant
+commercial rights to the changes made in Ss-babaaini.
