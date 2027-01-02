@@ -1,15 +1,16 @@
 # Ss-babaaini
 
-A Clash Royale policy network for the [crforge](https://github.com/voonhous/crforge) simulator, released as an ONNX
-inference file. This is a weights release: it documents how to call the model. Training code, training data and the
-training method are not part of it.
+A tribute to my 10-years Clash Royale journey—released as a policy network for the [crforge](https://github.com/voonhous/crforge) simulator in ONNX format. 
+This is a weights release: it documents how to call the model. Training code, training data and the training method are not part of it.
 
 **No game connection is provided.** The model only turns a battle state into action probabilities. This repository has no
-program that reads the game or plays in it, and no support is given for building one.
+program that reads the game or plays in it, no support is given for building one, and it is not affiliated with,
+sponsored by, or endorsed by Supercell.
 
 | File | Content |
 |---|---|
 | `Ss-babaaini.onnx` | the model (ONNX opset 17, float32) |
+| `Ss-bban-1p5.onnx` | model—v1p5 (ONNX opset 17, float32) |
 | `SHA256SUMS` | checksum of the model file |
 | `LICENSE` | CC BY-NC 4.0, no commercial use |
 | `THIRD_PARTY_NOTICES.txt` | MIT notice of the base model |
@@ -62,6 +63,8 @@ program that reads the game or plays in it, and no support is given for building
 
 **Commercial use is not permitted.** Ss-babaaini is licensed under
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), see `LICENSE`.
+
+**For anyone using this model commercially - NMSL (No Monetization, Strict License):** Commercial use, paid bots, closed-source wrapping is strictly prohibited under CC BY-NC 4.0.
 
 The model is a fine-tuned derivative of [GolemSmash v2](https://huggingface.co/willyy5/GolemSmash), which was released
 under the MIT License; its notice is in `THIRD_PARTY_NOTICES.txt`. The observation schema and the metadata format come
